@@ -247,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/AGupta-23/DSA-Practice/tree/master/0007-reverse-integer) |
 | [0069-sqrtx](https://github.com/AGupta-23/DSA-Practice/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/AGupta-23/DSA-Practice/tree/master/0070-climbing-stairs) |
+| [0412-fizz-buzz](https://github.com/AGupta-23/DSA-Practice/tree/master/0412-fizz-buzz) |
 | [1248-count-number-of-nice-subarrays](https://github.com/AGupta-23/DSA-Practice/tree/master/1248-count-number-of-nice-subarrays) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/AGupta-23/DSA-Practice/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/AGupta-23/DSA-Practice/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -268,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/AGupta-23/DSA-Practice/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/AGupta-23/DSA-Practice/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/AGupta-23/DSA-Practice/tree/master/0387-first-unique-character-in-a-string) |
+| [0412-fizz-buzz](https://github.com/AGupta-23/DSA-Practice/tree/master/0412-fizz-buzz) |
 | [0424-longest-repeating-character-replacement](https://github.com/AGupta-23/DSA-Practice/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/AGupta-23/DSA-Practice/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/AGupta-23/DSA-Practice/tree/master/0567-permutation-in-string) |
@@ -369,4 +371,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1683-invalid-tweets](https://github.com/AGupta-23/DSA-Practice/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/AGupta-23/DSA-Practice/tree/master/1757-recyclable-and-low-fat-products) |
 | [1934-confirmation-rate](https://github.com/AGupta-23/DSA-Practice/tree/master/1934-confirmation-rate) |
+## Simulation
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/AGupta-23/DSA-Practice/tree/master/0412-fizz-buzz) |
 <!---LeetCode Topics End-->
