@@ -12,7 +12,4 @@ class Solution:
                 count+=1
             else: count-=1
 
-        cnt = 0
-        for num in nums:
-            if num==candidate: cnt+=1
-            if cnt>n/2: return num
+        return candidate
