@@ -1,8 +1,15 @@
 class Solution:
     def majorityElement(self, nums: list[int]) -> int:
         n = len(nums)
-        map = {}
+        
+        count=0
+        candidate=None
+
         for num in nums:
-            map[num]=map.get(num,0) + 1
-            if map[num]>n/2:
-                return num
+            if count==0:
+                candidate = num
+            if num == candidate:
+                count+=1
+            else: count-=1
+
+        return candidate
