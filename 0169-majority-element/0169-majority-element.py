@@ -1,27 +1,8 @@
 class Solution:
-    def majorityElement(self, nums: List[int]) -> int:
-
+    def majorityElement(self, nums: list[int]) -> int:
         n = len(nums)
-        
-        count = 0
-        candidate = None
-
+        map = {}
         for num in nums:
-            if count == 0:
-                candidate = num
-
-            if candidate == num:
-                count+=1
-            else: # candidate!=num
-                count-=1
-        # return candidate
-
-        #verification
-        count = 0
-        for num in nums:
-            if num == candidate:
-                count+=1
-        if count > n//2:
-            return candidate
-
-        
+            map[num]=map.get(num,0) + 1
+            if map[num]>n/2:
+                return num
